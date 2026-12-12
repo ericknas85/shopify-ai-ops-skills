@@ -1,0 +1,9 @@
+flowchart LR
+    A[Photos + Raw Item Data in AppSheet / Sheet] --> B[Webhook Trigger in Make.com]
+    B --> C[Multimodal LLM: Gemini / Claude Strict JSON]
+    C --> D{Valid JSON & Confidence >= 0.9?}
+    D -- Yes --> E[Shopify Admin GraphQL: productSet]
+    E --> F{userErrors Empty?}
+    F -- Yes --> G[Log Success + Product URL in ERP]
+    F -- No --> H[Log Error + Alert Ops Team]
+    D -- No --> I[Create as DRAFT + Flag Human Review]

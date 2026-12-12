@@ -1,0 +1,25 @@
+# Shopify Admin GraphQL API (2025/2026+) - Atomic Product Creation/Update via productSet
+# Always check BOTH HTTP status AND response.data.productSet.userErrors!
+
+mutation CreateOrUpdateProduct($input: ProductSetInput!, $synchronous: Boolean!) {
+  productSet(input: $input, synchronous: $synchronous) {
+    product {
+      id
+      handle
+      title
+      status
+      variants(first: 10) {
+        nodes {
+          id
+          sku
+          price
+        }
+      }
+    }
+    userErrors {
+      code
+      field
+      message
+    }
+  }
+}
