@@ -1,6 +1,6 @@
 ---
 name: shopify-whatsapp-recovery
-description: Designs Shopify webhook-to-WhatsApp automation flows for abandoned checkout recovery, pre-purchase product Q&A, order tracking updates, and exchange/return triage with anti-ban and anti-hallucination guardrails. Use when connecting Shopify events to WhatsApp via Make.com, Zapier, Official WABA, or Z-API.
+description: Designs Shopify webhook-to-WhatsApp automation flows for abandoned checkout recovery, pre-purchase product Q&A, order tracking updates, and exchange/return triage with anti-ban and anti-hallucination guardrails. Make sure to use this skill whenever a user wants to connect Shopify orders/checkouts to WhatsApp via Make.com, Zapier, Official WABA, or Z-API.
 ---
 
 # Shopify WhatsApp Recovery & Post-Sale (`shopify-whatsapp-recovery`)
@@ -26,3 +26,11 @@ Connect Shopify store events to WhatsApp to recover abandoned checkouts, answer 
 1. **Webhook-to-WhatsApp Architecture** (Mermaid `flowchart LR`)
 2. **Message Templates** (human, polite, WABA-compliant, PT-BR or EN)
 3. **Recovery KPIs:** Checkout recovery rate (%), incremental revenue recovered, and support ticket deflection (%).
+
+## Concrete Example
+
+**User Input:** "Connect our Shopify store to WhatsApp to recover abandoned checkouts and cut 'where is my order?' support tickets."
+
+**Expected Output Summary:**
+1. Mermaid webhook architecture (`checkouts/create +30m check`, `orders/paid`, `orders/fulfilled`).
+2. Concierge recovery message (asks about sizing/shipping/PIX friction before discounting) + deterministic order tracking lookup via Shopify Admin API.

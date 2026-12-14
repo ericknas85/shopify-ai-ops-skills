@@ -1,6 +1,6 @@
 ---
 name: shopify-catalog-pipeline
-description: Architects end-to-end AI product cataloging pipelines for Shopify using the Admin GraphQL API (productSet mutation), multimodal LLMs (Gemini/Claude), strict JSON schemas, and validation gates. Use when automating bulk product creation, unique-SKU cataloging (fashion, thrift, luxury, multi-variant), or migrating messy spreadsheets into Shopify.
+description: Architects end-to-end AI product cataloging pipelines for Shopify using the Admin GraphQL API (productSet mutation), multimodal LLMs (Gemini/Claude), strict JSON schemas, and validation gates. Make sure to use this skill whenever a user wants to automate Shopify product creation, catalog unique SKUs (fashion, thrift, luxury, multi-variant), or replace slow manual Shopify uploads.
 ---
 
 # Shopify Catalog Pipeline (`shopify-catalog-pipeline`)
@@ -37,3 +37,15 @@ Define the exact JSON payload the LLM must return (title, descriptionHtml, seoTi
 - Using deprecated Shopify REST Product APIs for new automation builds.
 - Ignoring GraphQL `userErrors` arrays and assuming HTTP 200 means the product was created.
 - Auto-publishing AI-guessed prices without a deterministic price rule or human sign-off.
+
+## Bundled Templates
+
+Use `../../templates/productSet-graphql-mutation.graphql`, `../../templates/product-json-schema.json`, and `../../templates/catalog-pipeline-flow.mermaid` as production reference artifacts.
+
+## Concrete Example
+
+**User Input:** "We list 200 unique circular-fashion pieces/month on Shopify and each product takes 35 minutes manually."
+
+**Expected Output Summary:**
+1. Pipeline diagram (`AppSheet Photos -> Make.com -> Gemini Strict JSON -> Validator -> Shopify productSet GraphQL`).
+2. Validation rule checking both HTTP 200 and empty `userErrors`, defaulting low-confidence items (`< 0.9`) to `DRAFT`.

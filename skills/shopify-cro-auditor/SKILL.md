@@ -1,6 +1,6 @@
 ---
 name: shopify-cro-auditor
-description: Audits Shopify product pages (PDPs), cart drawers, and mobile checkout funnels using behavioral signals (GA4, Microsoft Clarity, Core Web Vitals, payment/shipping friction) and outputs a prioritized Impact vs. Effort CRO backlog. Use when diagnosing low Shopify conversion rates or high cart abandonment.
+description: Audits Shopify product pages (PDPs), cart drawers, and mobile checkout funnels using behavioral signals (GA4, Microsoft Clarity, Core Web Vitals, payment/shipping friction) and outputs a prioritized Impact vs. Effort CRO backlog. Make sure to use this skill whenever a user diagnoses low Shopify conversion rates, high cart abandonment, or mobile PDP friction.
 ---
 
 # Shopify CRO Auditor (`shopify-cro-auditor`)
@@ -25,3 +25,15 @@ Diagnose why traffic is not converting on a Shopify store and turn findings into
 1. **Top 5 Quick Wins (Implement This Week)**
 2. **Prioritized CRO Backlog Table** (`Area` | `Friction Found` | `Hypothesis` | `Impact (1-5)` | `Effort (1-5)` | `Metric to Track`)
 3. **A/B Test Plan** for the top 2 hypotheses.
+
+## Bundled Templates
+
+Use `../../templates/pdp-cro-checklist.md` as the 20-point mobile PDP and checkout audit baseline.
+
+## Concrete Example
+
+**User Input:** "Our Shopify store gets 20,000 mobile visits/month but conversion is stuck at 0.7% with high cart drop-off."
+
+**Expected Output Summary:**
+1. Top 5 Quick Wins (above-the-fold PIX/installment visibility, CEP shipping calculator before checkout, sticky mobile Add-to-Cart, removing 4 blocking apps, free-shipping progress bar).
+2. Prioritized ICE backlog table + 2 A/B test hypotheses tracked in GA4 & Clarity.

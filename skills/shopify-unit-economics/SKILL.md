@@ -1,6 +1,6 @@
 ---
 name: shopify-unit-economics
-description: Calculates true net contribution margin per SKU and per order on Shopify stores (COGS, payment gateway/PIX/installment fees, shipping subsidies, taxes, returns/exchanges, and paid media CAC). Use when auditing Shopify profitability, setting discount ceilings, or building executive e-commerce dashboards.
+description: Calculates true net contribution margin per SKU and per order on Shopify stores (COGS, payment gateway/PIX/installment fees, shipping subsidies, taxes, returns/exchanges, and paid media CAC). Make sure to use this skill whenever a user audits Shopify profitability, sets coupon/discount ceilings, calculates break-even ROAS, or sets free-shipping thresholds.
 ---
 
 # Shopify Unit Economics (`shopify-unit-economics`)
@@ -34,3 +34,11 @@ Calculate true contribution margin (CM1, CM2, CM3) for Shopify D2C brands so fou
 - **Break-even ROAS:** `1 / CM2_%`
 - **Maximum Safe Discount %** before CM3 hits zero
 - **Recommended Free-Shipping Threshold** (`1.2x` to `1.3x` current AOV)
+
+## Concrete Example
+
+**User Input:** "Our AOV is R$ 280, COGS is R$ 85, shipping subsidy is R$ 22, taxes 8%, blended card/PIX fee 5%, returns 6%, and CAC is R$ 70. Can we offer 15% off?"
+
+**Expected Output Summary:**
+1. Full Order P&L table (Net Rev -> CM1 -> CM2 -> CM3) showing true net profit per order.
+2. Break-even ROAS, max safe coupon % before CM3 goes negative, and recommended free-shipping threshold (R$ 340-360).

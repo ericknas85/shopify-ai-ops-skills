@@ -1,6 +1,6 @@
 ---
 name: shopify-metafields-architect
-description: Designs scalable Shopify metafields, metaobjects, tag taxonomies, and automated smart collections for large D2C catalogs (fashion, beauty, home, multi-brand). Use when organizing a messy Shopify store, building faceted storefront filters, or preparing a catalog for ERP/AI automation.
+description: Designs scalable Shopify metafields, metaobjects, tag taxonomies, and automated smart collections for large D2C catalogs (fashion, beauty, home, multi-brand). Make sure to use this skill whenever a user has messy Shopify tags, broken storefront filters, or wants to structure product attributes cleanly for ERP and AI automation.
 ---
 
 # Shopify Metafields Architect (`shopify-metafields-architect`)
@@ -38,3 +38,11 @@ Output a ready-to-create schema table:
 - Creating 200+ inconsistent free-text tags (`verao26`, `Verão 2026`, `verao-2026`) that break filters.
 - Putting unstructured HTML inside metafields meant for storefront filtering.
 - Exceeding Shopify's variant limits without planning product-splitting or Metaobject links.
+
+## Concrete Example
+
+**User Input:** "Our beauty Shopify store has 300 messy tags like 'pele_oleosa', 'Pele Oleosa', and 'promo-off' breaking our collection filters."
+
+**Expected Output Summary:**
+1. Clean separation: move `skin_type`, `finish`, and `ingredients` to typed Metafields (`specs.skin_type`) and Metaobjects; keep Tags strictly for ops (`ops:no-discount`).
+2. Safe 3-step migration plan with CSV backup before switching Search & Discovery filters.
