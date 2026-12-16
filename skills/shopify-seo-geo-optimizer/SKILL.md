@@ -1,6 +1,6 @@
 ---
 name: shopify-seo-geo-optimizer
-description: Optimizes Shopify product pages (PDPs) and collections for both traditional Google SEO and GEO (Generative Engine Optimization for ChatGPT, Perplexity, and Google AI Overviews) using structured Product JSON-LD, intent-driven copy, and zero AI cliches. Make sure to use this skill whenever a user wants to rewrite Shopify product descriptions, improve organic search traffic, or add structured JSON-LD schema.
+description: Optimizes Shopify PDPs and collections for Google SEO and AI search (GEO) using factual spec tables, buyer FAQs, and Product JSON-LD. Use when rewriting product pages or adding structured schema.
 ---
 
 # Shopify SEO & GEO Optimizer (`shopify-seo-geo-optimizer`)
@@ -46,3 +46,7 @@ Provide a clean, valid `application/ld+json` `Product` + `FAQPage` snippet ready
 1. Clean 58-char SEO title + 150-char meta description + 2-line value hook.
 2. Factual specs table (100% linen, GSM weight, fit, care) + 4 real buyer FAQs.
 3. Valid `Product` + `FAQPage` `application/ld+json` Liquid snippet.
+
+## Definition of Done
+
+SEO title (50-60 chars), meta description (140-155 chars), factual specs table, 3-5 buyer FAQs, alt-texts, and valid `Product` + `FAQPage` `JSON-LD` are all delivered.

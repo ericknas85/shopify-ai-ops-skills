@@ -1,6 +1,6 @@
 ---
 name: shopify-whatsapp-recovery
-description: Designs Shopify webhook-to-WhatsApp automation flows for abandoned checkout recovery, pre-purchase product Q&A, order tracking updates, and exchange/return triage with anti-ban and anti-hallucination guardrails. Make sure to use this skill whenever a user wants to connect Shopify orders/checkouts to WhatsApp via Make.com, Zapier, Official WABA, or Z-API.
+description: Connects Shopify webhooks (abandoned checkout, order paid, fulfillment) to guardrail-protected WhatsApp recovery and tracking flows. Use when integrating Shopify events with WhatsApp via Make, Zapier, WABA, or Z-API.
 ---
 
 # Shopify WhatsApp Recovery & Post-Sale (`shopify-whatsapp-recovery`)
