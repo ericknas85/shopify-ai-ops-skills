@@ -14,6 +14,10 @@
 
 </div>
 
+<p align="center">
+  <img src="assets/before-after.png" alt="Before and after Shopify cataloging: 35 to 40 minutes down to 1 to 2 minutes" width="900" />
+</p>
+
 ---
 
 ## Why This Repository Exists
